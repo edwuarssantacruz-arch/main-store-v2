@@ -9,7 +9,7 @@ define('DB_USER', 'postgres');
 define('DB_PASS', 'CAMBIAR');               // <<< su contraseña
 
 // Carpeta del proyecto dentro de htdocs / www (con / al inicio y al final)
-define('BASE_URL', '/main-store2/');
+define('BASE_URL', '/main-store-v2/');
 
 define('DEFAULT_PHOTO', 'assets/img/photos/photo_defaul.png');
 
