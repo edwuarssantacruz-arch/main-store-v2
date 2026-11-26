@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" role="img" aria-label="Sin imagen">
+  <rect width="600" height="400" fill="#1f1f1f"/>
+  <rect x="0.5" y="0.5" width="599" height="399" fill="none" stroke="#2e2e2e"/>
+  <g fill="none" stroke="#d4af37" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" opacity="0.85">
+    <path d="M285 95 h30 v45 c0 12 25 22 25 50 v105 c0 10 -8 18 -18 18 h-44 c-10 0 -18 -8 -18 -18 v-105 c0 -28 25 -38 25 -50 z"/>
+    <path d="M280 95 h40"/>
+    <path d="M262 215 h76"/>
+    <path d="M262 265 h76"/>
+  </g>
+  <text x="300" y="360" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" letter-spacing="3" fill="#777">SIN IMAGEN</text>
+</svg>
